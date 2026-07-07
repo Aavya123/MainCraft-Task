@@ -1,0 +1,62 @@
+.about-banner {
+    background-image: linear-gradient(90deg, rgba(10, 31, 39, 0.88), rgba(10, 31, 39, 0.42)), url("../images/about.jpg");
+}
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 44px;
+    align-items: center;
+}
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.stats-row div {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--soft);
+}
+
+.stats-row strong {
+    display: block;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.stats-row span {
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.values-section {
+    padding-top: 20px;
+}
+
+.value-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.value-list article {
+    padding: 24px;
+}
+
+@media (max-width: 820px) {
+    .about-story,
+    .value-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .stats-row {
+        grid-template-columns: 1fr;
+    }
+}

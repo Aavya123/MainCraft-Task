@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MainCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="brand" href="index.html" aria-label="MainCraft home">
+                <img src="images/logo.png" alt="MainCraft logo">
+                <span>MainCraft</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+                <li><a href="submissions.html">Submissions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner contact-banner">
+            <div>
+                <p class="eyebrow">Contact Form</p>
+                <h1>Send a message and save it locally.</h1>
+                <p>The form validates required fields, stores successful entries in LocalStorage, and makes them available on the submissions page.</p>
+            </div>
+        </section>
+
+        <section class="section contact-layout">
+            <aside class="contact-panel">
+                <h2>Project Contact</h2>
+                <p>Use this form to test the Task 3 browser storage workflow.</p>
+                <ul>
+                    <li><strong>Website:</strong> www.maincrafts.com</li>
+                    <li><strong>Email:</strong> hr@maincrafts.com</li>
+                    <li><strong>Task:</strong> Full Stack Web Development Internship - Task 3</li>
+                </ul>
+            </aside>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <small class="error-message" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                    <small class="error-message" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message"></textarea>
+                    <small class="error-message" id="messageError"></small>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn primary" type="submit">Submit Message</button>
+                    <a class="btn secondary" href="submissions.html">View Saved</a>
+                </div>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MainCraft</strong>
+            <p>www.maincrafts.com | hr@maincrafts.com</p>
+        </div>
+        <p>Full Stack Web Development Internship - Task 3</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

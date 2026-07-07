@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submissions | MainCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/submission.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="brand" href="index.html" aria-label="MainCraft home">
+                <img src="images/logo.png" alt="MainCraft logo">
+                <span>MainCraft</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="active" href="submissions.html">Submissions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner submissions-banner">
+            <div>
+                <p class="eyebrow">Saved Data</p>
+                <h1>Contact form submissions.</h1>
+                <p>Entries below are loaded directly from the browser's LocalStorage.</p>
+            </div>
+        </section>
+
+        <section class="section submissions-section">
+            <div class="submissions-toolbar">
+                <div>
+                    <p class="eyebrow">Local Records</p>
+                    <h2 id="submissionCount">0 submissions</h2>
+                </div>
+                <div class="toolbar-actions">
+                    <a class="btn secondary" href="contact.html">Add New</a>
+                    <button class="btn danger" id="clearSubmissions" type="button">Clear All</button>
+                </div>
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <h3>No submissions yet</h3>
+                <p>Submit the contact form first, then return here to see the saved information.</p>
+                <a class="btn primary" href="contact.html">Open Contact Form</a>
+            </div>
+
+            <div class="submission-list" id="submissionList" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MainCraft</strong>
+            <p>www.maincrafts.com | hr@maincrafts.com</p>
+        </div>
+        <p>Full Stack Web Development Internship - Task 3</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/submission.js"></script>
+</body>
+</html>
